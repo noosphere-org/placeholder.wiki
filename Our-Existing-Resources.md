@@ -2,6 +2,9 @@
 * Shawn's Canadian Entity
 * Shawn's German Entity
 
+# Companies
+* Alchemyst Vapes -- Siddian
+
 # Domains
 * http://noosphere.org -- Shawn
 * http://noosphere.ai -- Gabe
