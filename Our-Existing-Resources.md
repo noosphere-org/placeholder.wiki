@@ -1,7 +1,8 @@
 # Domains
-* http://noosphere.org -- Shawn
-* http://noosphere.ai -- Gabe
-* http://nooron.com -- Shawn
+* noosphere.org -- Shawn
+* noosphere.ai -- Gabe
+* opensourcereligion.ai -- Gabe
+* nooron.com -- Shawn
 
 # Slack
 * BeliefGenome.slack.com
