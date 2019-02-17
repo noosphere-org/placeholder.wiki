@@ -1,1 +1,3 @@
-Welcome to the placeholder wiki!
+
+Our Beliefs:
+* 
