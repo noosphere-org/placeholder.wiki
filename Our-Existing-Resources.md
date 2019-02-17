@@ -16,4 +16,4 @@
 * http://NoosphereProject.slack.com
 
 # Nonprofits
-* [WEDO Now](http://www.wedonow.org/)
+* [WEDO Now](http://www.wedonow.org/) -- Jeromi
