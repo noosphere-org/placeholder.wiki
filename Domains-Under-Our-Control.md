@@ -11,6 +11,7 @@ Held:
 * ponderate.org
 * ponderate.com
 * scientrifuge.com
+* scientrifuge.org
 * dendwright.com
 * onebigbra.in
 * onebigpla.net
