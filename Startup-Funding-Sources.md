@@ -10,3 +10,7 @@
 ## Angel Investors
 
 ## Kickstarter
+
+## Philanthropists
+
+## Monied Collaborators
