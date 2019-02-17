@@ -1,1 +1,1 @@
-A non-profit umbrella organization
+A non-profit umbrella organization around the "noosphere" brand, that attracts talent and funding for our vision
