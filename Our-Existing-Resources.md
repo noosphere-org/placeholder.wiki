@@ -4,6 +4,7 @@
 
 # Companies
 * Alchemyst Vapes -- Siddian
+* VRFit -- Siddian
 
 # Domains
 * http://noosphere.org -- Shawn
