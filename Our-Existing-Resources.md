@@ -1,3 +1,7 @@
+# Entities
+* Shawn's Canadian Entity
+* Shawn's German Entity
+
 # Domains
 * http://noosphere.org -- Shawn
 * http://noosphere.ai -- Gabe
