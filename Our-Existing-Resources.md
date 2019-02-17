@@ -10,6 +10,8 @@
 * http://nooron.com -- Shawn
 * http://ideosphere.ai -- Gabe
 * http://beliefgenome.ai -- Gabe
+* http://beliefgenome.com -- Siddian
+* http://beliefgenome.org -- Siddian
 
 # Slack
 * http://BeliefGenome.slack.com
