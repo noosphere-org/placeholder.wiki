@@ -2,6 +2,7 @@
 * http://noosphere.org -- Shawn
 * http://noosphere.ai -- Gabe
 * http://opensourcereligion.ai -- Gabe
+* http://noogenesis.ai -- Gabe
 * http://nooron.com -- Shawn
 
 # Slack
