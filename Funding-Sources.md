@@ -3,4 +3,6 @@
 
 ## Government Grants
 
+## Scholarships
+
 ## Angel Investors
