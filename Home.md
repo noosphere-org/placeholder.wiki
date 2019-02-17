@@ -4,6 +4,6 @@ Our Beliefs:
 
 *  k
 
-Candidate Axioms: 
+Our Axioms: 
 
 * "The path to Hell is paved with good intentions"
