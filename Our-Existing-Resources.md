@@ -1,4 +1,4 @@
 # Domains
-* http://noosphere.org
-* http://noosphere.ai
-* http://nooron.com
+* http://noosphere.org -- Shawn
+* http://noosphere.ai -- Gabe
+* http://nooron.com -- Shawn
