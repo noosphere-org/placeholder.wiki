@@ -4,6 +4,7 @@
 * http://opensourcereligion.ai -- Gabe
 * http://noogenesis.ai -- Gabe
 * http://nooron.com -- Shawn
+* http://ideosphere.ai -- Gabe
 
 # Slack
 * http://BeliefGenome.slack.com
