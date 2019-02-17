@@ -12,3 +12,4 @@
 * http://NoosphereProject.slack.com
 
 # Nonprofits
+* [WEDO](http://www.wedonow.org/)
