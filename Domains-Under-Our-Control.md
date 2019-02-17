@@ -1,0 +1,14 @@
+* noosphere.org
+* noosphere.ai
+* wedo.org
+* nooron.org
+* nooron.com
+* nooron.net
+* ponderate.net
+* ponderate.org
+* ponderate.com
+* scientrifuge.com
+* dendwright.com
+* onebigbra.in
+* onebigpla.net
+* onebra.in
