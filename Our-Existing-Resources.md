@@ -7,3 +7,5 @@
 # Slack
 * http://BeliefGenome.slack.com
 * http://NoosphereProject.slack.com
+
+# Nonprofits
