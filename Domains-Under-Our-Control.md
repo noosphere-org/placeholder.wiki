@@ -1,8 +1,11 @@
-* noosphere.org
-* noosphere.ai
-* wedo.org
-* nooron.org
-* nooron.com
+Sites:
+* http://noosphere.org
+* http://noosphere.ai
+* http://wedo.org
+* http://nooron.org
+* http://nooron.com
+
+Held:
 * nooron.net
 * ponderate.net
 * ponderate.org
