@@ -1,7 +1,7 @@
 ## Universities
+* Guelph, Alberta, Cambridge currently funding HuViz
 * Vienna University
 * University of North Carolina Charlotte
-* Guelph, Alberta, Cambridge currently funding HuViz
 
 ## Government Grants
 
@@ -14,3 +14,4 @@
 ## Philanthropists
 
 ## Monied Collaborators
+* WeDo (Jeromi) current supporter (501c3)
